@@ -1,8 +1,8 @@
 class Claudius < Formula
   desc "Claude Code usage limits in your macOS menu bar"
   homepage "https://abd-k.github.io/claudius-claude-code-usage/"
-  url "https://github.com/Abd-K/claudius-claude-code-usage/archive/refs/tags/v1.1.2.tar.gz"
-  sha256 "8fa8fe9d79a6c3bbc934516861660a6618daeeea2a1ffc14ca83306222373851"
+  url "https://github.com/Abd-K/claudius-claude-code-usage/archive/refs/tags/v1.1.3.tar.gz"
+  sha256 "703e2ac43490537e4cf9d224d05a665bc86bcd0e7373d9917175419f4a839d44"
   license "MIT"
 
   depends_on macos: :ventura
